@@ -1,0 +1,341 @@
+/* Dallas Mavericks 2011 from-scratch page */
+
+:root {
+  --bg: #07182f;
+  --panel: #0d2447;
+  --cream: #fffaf0;
+  --blue: #1e73be;
+  --green: #83bf31;
+  --gold: #c6a15b;
+  --line: rgba(255, 250, 240, 0.16);
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  color: var(--cream);
+  background:
+    radial-gradient(circle at 85% 8%, rgba(30, 115, 190, 0.25), transparent 24rem),
+    var(--bg);
+  font-family: "DM Sans", system-ui, sans-serif;
+  line-height: 1.6;
+}
+
+a { color: #86c5ee; }
+a:hover { color: var(--cream); }
+
+.wrap {
+  width: min(1100px, calc(100% - 2rem));
+  margin: 0 auto;
+}
+
+.topbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.1rem 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 0.88rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.topbar strong { color: var(--green); }
+.topbar nav { display: flex; flex-wrap: wrap; gap: 1.1rem; }
+.topbar a { text-decoration: none; color: var(--cream); }
+
+#banner {
+  position: relative;
+  min-height: 470px;
+  margin: 1.5rem 0 3.5rem;
+  overflow: hidden;
+  border: 2px solid var(--cream);
+  background: #0d2447;
+  box-shadow: 12px 12px 0 var(--blue);
+}
+
+#banner img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.16;
+  filter: grayscale(1) contrast(1.4);
+  mix-blend-mode: luminosity;
+}
+
+.court-lines {
+  position: absolute;
+  width: 28rem;
+  height: 28rem;
+  right: -8rem;
+  bottom: -16rem;
+  border: 2rem solid rgba(131, 191, 49, 0.45);
+  border-radius: 50%;
+  transform: rotate(-12deg);
+}
+
+.court-lines::before {
+  content: "";
+  position: absolute;
+  width: 8rem;
+  height: 16rem;
+  left: 8rem;
+  top: -8rem;
+  border: 0.5rem solid rgba(255, 250, 240, 0.35);
+  transform: rotate(12deg);
+}
+
+.kicker-box {
+  position: relative;
+  z-index: 1;
+  max-width: 650px;
+  padding: 3.25rem 3.5rem;
+}
+
+.eyebrow,
+.round-number,
+.big-drop {
+  margin: 0 0 0.5rem;
+  color: var(--green);
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.kicker-box h1 {
+  margin: 0;
+  font-family: "Bebas Neue", Impact, sans-serif;
+  font-size: clamp(5rem, 12vw, 9.5rem);
+  line-height: 0.76;
+  letter-spacing: 0.01em;
+  text-shadow: 5px 5px 0 var(--blue);
+}
+
+.deck {
+  max-width: 36rem;
+  margin: 2rem 0 0;
+  font-size: 1.08rem;
+  font-weight: 600;
+}
+
+#story { padding-bottom: 3rem; }
+#story-body { position: relative; }
+.prose h2 { font-size: clamp(2rem, 5vw, 4.2rem); line-height: 1; }
+.prose p { max-width: 48rem; }
+
+.opening {
+  display: grid;
+  grid-template-columns: 150px 1fr;
+  gap: 1.5rem;
+  padding: 1.5rem 0 4.5rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.opening h2 { grid-column: 2; margin: 0; }
+.opening p:last-child { grid-column: 2; margin: 0; color: #d4e2ef; font-size: 1.08rem; }
+.big-drop { grid-column: 1; grid-row: 1 / span 2; writing-mode: vertical-rl; font-size: 1.1rem; }
+
+.rounds { padding: 4.5rem 0; }
+.rounds > h2 { margin: 0 0 1.5rem; }
+.rounds > h2 span { color: var(--green); }
+
+.round-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+.round-card {
+  min-height: 270px;
+  padding: 1.5rem;
+  border: 1px solid var(--cream);
+  background: var(--panel);
+  transition: transform 150ms ease;
+}
+
+.round-card:hover { transform: translateY(-5px) rotate(-1deg); }
+.round-card.blue { background: #125493; }
+.round-card.green { background: #3f661f; }
+.round-card.gold { background: #75602f; }
+.round-card h3 {
+  margin: 0.2rem 0;
+  font-family: "Bebas Neue", Impact, sans-serif;
+  font-size: 3.5rem;
+  line-height: 1;
+}
+
+.round-card .series {
+  margin: 0 0 1.2rem;
+  color: var(--cream);
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.dirk-section {
+  display: grid;
+  grid-template-columns: 230px 1fr;
+  gap: 2.5rem;
+  align-items: center;
+  margin: 1rem 0 4.5rem;
+  padding: 3rem;
+  border: 2px solid var(--cream);
+  background: var(--blue);
+  box-shadow: 10px 10px 0 var(--green);
+}
+
+.dirk-badge {
+  display: grid;
+  place-content: center;
+  width: 210px;
+  height: 210px;
+  border: 0.7rem solid var(--cream);
+  border-radius: 50%;
+  text-align: center;
+  transform: rotate(-6deg);
+}
+
+.dirk-badge span {
+  display: block;
+  font-family: "Bebas Neue", Impact, sans-serif;
+  font-size: 5.5rem;
+  line-height: 0.75;
+}
+
+.dirk-badge small { margin-top: 0.8rem; font-weight: 800; line-height: 1.1; }
+.dirk-section h2 { margin: 0.2rem 0 1rem; }
+.dirk-section p { color: var(--cream); }
+
+.stat-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.5rem;
+  margin: 1.5rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.stat-list li {
+  padding: 0.8rem;
+  border-top: 3px solid var(--green);
+  background: rgba(7, 24, 47, 0.35);
+}
+
+.stat-list strong { display: block; font-size: 1.55rem; }
+.stat-list span { display: block; font-size: 0.78rem; text-transform: uppercase; }
+
+.quote-block {
+  margin: 0 0 4.5rem;
+  padding: 3rem;
+  text-align: center;
+  border: 1px solid var(--line);
+  background: #050e1c;
+}
+
+.quote-block blockquote {
+  max-width: 780px;
+  margin: 0 auto 0.75rem;
+  font-family: Georgia, serif;
+  font-size: clamp(1.8rem, 4vw, 3.2rem);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.quote-block cite { color: var(--green); font-style: normal; font-weight: 800; }
+
+.video-block {
+  margin: 0 0 4.5rem;
+  padding: 2rem;
+  border: 1px solid var(--line);
+  background: var(--panel);
+}
+
+.video-block h2 { margin: 0 0 0.7rem; }
+.video-block > p { color: #d4e2ef; }
+
+.video-frame {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: #000;
+}
+
+.video-frame iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.video-fallback { margin: 0.75rem 0 0; }
+.video-fallback a { color: #86c5ee; }
+
+.media-block { margin: 2rem 0 5rem; }
+.media-block h2 { margin: 0 0 0.7rem; }
+.media-block > p { color: #d4e2ef; }
+
+.bracket {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.5rem;
+  margin: 1.5rem 0;
+}
+
+.bracket div {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  min-height: 80px;
+  padding: 0.8rem;
+  border: 1px solid var(--line);
+  background: var(--panel);
+}
+
+.bracket span { grid-column: 1 / -1; color: var(--green); font-size: 0.7rem; text-transform: uppercase; }
+.bracket strong { font-family: "Bebas Neue", Impact, sans-serif; font-size: 2.2rem; }
+.bracket em { color: var(--gold); font-style: normal; font-weight: 800; }
+
+.tableau-shell {
+  min-height: 480px;
+  padding: 0.75rem;
+  border: 1px solid var(--line);
+  background: var(--panel);
+}
+
+tableau-viz {
+  display: block;
+  width: 100%;
+  height: 520px;
+}
+
+.foot {
+  padding: 1.5rem 0 2.5rem;
+  border-top: 1px solid var(--line);
+  color: #9db3c7;
+  font-size: 0.88rem;
+}
+
+.foot nav { display: flex; flex-wrap: wrap; gap: 1.2rem; margin-bottom: 0.6rem; }
+.foot a { color: var(--cream); text-decoration: none; }
+
+@media (max-width: 760px) {
+  #banner { min-height: 430px; }
+  .kicker-box { padding: 2.5rem 1.5rem; }
+  .kicker-box h1 { font-size: clamp(4.2rem, 20vw, 7rem); }
+  .opening { grid-template-columns: 1fr; }
+  .opening h2, .opening p:last-child { grid-column: 1; }
+  .big-drop { grid-column: 1; grid-row: auto; writing-mode: horizontal-tb; }
+  .round-grid { grid-template-columns: 1fr; }
+  .dirk-section { grid-template-columns: 1fr; padding: 2rem 1.5rem; }
+  .dirk-badge { width: 180px; height: 180px; }
+  .stat-list { grid-template-columns: 1fr; }
+  .video-block { padding: 1.25rem; }
+  .bracket { grid-template-columns: 1fr 1fr; }
+}

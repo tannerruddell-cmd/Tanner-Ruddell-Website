@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Finals Trivia · Tanner Ruddell</title>
+  <meta name="description" content="Play a quick NBA Finals trivia game about champions, Finals MVPs, records, and iconic games.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,640&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootswatch@5.3.3/dist/lux/bootstrap.min.css">
+  <link rel="stylesheet" href="theme.css">
+  <link rel="stylesheet" href="trivia.css">
+  <script src="finals-trivia.js" defer></script>
+</head>
+<body class="trivia-page">
+  <a class="skip" href="#content">Skip to content</a>
+  <nav class="navbar navbar-expand-lg site-nav">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Tanner Ruddell</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#primary" aria-controls="primary" aria-expanded="false" aria-label="Open the menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="primary">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="resume.html">Résumé</a></li>
+          <li class="nav-item"><a class="nav-link" href="scratch.html">Dirk &amp; the 2011 Mavericks</a></li>
+          <li class="nav-item"><a class="nav-link" href="finals-trivia.html" aria-current="page">Finals Trivia</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main id="content">
+    <section class="trivia-hero">
+      <div class="container">
+        <p class="eyebrow">Tip-off challenge</p>
+        <h1>Finals Trivia</h1>
+        <p>Ten questions. One shot at a perfect score. Test your knowledge of NBA champions, Finals MVPs, records, and unforgettable games.</p>
+      </div>
+    </section>
+
+    <section class="container trivia-container" aria-label="NBA Finals trivia game">
+      <div class="scoreboard" aria-label="Game score">
+        <div class="score-item">
+          <span class="score-label">Correct</span>
+          <strong id="correctCount">0 / 10</strong>
+        </div>
+        <div class="score-item">
+          <span class="score-label">Points</span>
+          <strong id="pointsCount">0</strong>
+        </div>
+        <div class="score-item">
+          <span class="score-label">Streak</span>
+          <strong id="streakCount">0</strong>
+        </div>
+      </div>
+
+      <div class="progress-wrap">
+        <div class="progress-label">
+          <span id="questionCount">Question 1 of 10</span>
+          <span id="progressPercent">0%</span>
+        </div>
+        <div id="progressBar" class="progress-track" role="progressbar" aria-label="Quiz progress" aria-valuemin="0" aria-valuemax="10" aria-valuenow="0">
+          <span id="progressFill"></span>
+        </div>
+      </div>
+
+      <section id="quizPanel" class="quiz-card" aria-labelledby="questionText">
+        <p id="questionCategory" class="question-category">Finals history</p>
+        <h2 id="questionText" tabindex="-1">Loading question…</h2>
+        <div id="answerButtons" class="answer-grid" role="group" aria-label="Answer choices"></div>
+        <p id="answerFeedback" class="answer-feedback" role="status" aria-live="polite" hidden></p>
+        <button id="nextButton" class="btn btn-brass next-button" type="button" hidden>Next question</button>
+      </section>
+
+      <section id="resultsPanel" class="results-card" aria-labelledby="resultsTitle" hidden>
+        <p class="question-category">Final buzzer</p>
+        <h2 id="resultsTitle" tabindex="-1">Game over</h2>
+        <p id="resultsMessage"></p>
+        <p class="results-score"><strong id="finalCorrect">0 / 10</strong><span>correct</span><strong id="finalPoints">0</strong><span>points</span></p>
+        <button id="playAgainButton" class="btn btn-brass" type="button">Play again</button>
+      </section>
+
+      <aside class="fact-notes">
+        <h2>About the stats</h2>
+        <p>The “most efficient” question defines efficiency as field-goal percentage in the 2011 Finals, with a 50-attempt minimum to avoid tiny samples. Finals series and player stats are linked below.</p>
+        <ul>
+          <li><a href="https://www.basketball-reference.com/playoffs/2011-nba-finals-mavericks-vs-heat.html" target="_blank" rel="noopener noreferrer">2011 NBA Finals: Mavericks vs. Heat</a></li>
+          <li><a href="https://www.basketball-reference.com/playoffs/2016-nba-finals-cavaliers-vs-warriors.html" target="_blank" rel="noopener noreferrer">2016 NBA Finals: Cavaliers vs. Warriors</a></li>
+          <li><a href="https://www.nba.com/news/history-finals-mvp-award-winners" target="_blank" rel="noopener noreferrer">NBA Finals MVP award winners</a></li>
+          <li><a href="https://www.basketball-reference.com/players/r/russebi01.html" target="_blank" rel="noopener noreferrer">Bill Russell player statistics</a></li>
+          <li><a href="https://www.basketball-reference.com/players/w/westje01.html" target="_blank" rel="noopener noreferrer">Jerry West player statistics</a></li>
+        </ul>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <nav aria-label="Footer">
+        <a href="index.html">Home</a>
+        <a href="resume.html">Résumé</a>
+        <a href="scratch.html">Dirk &amp; the 2011 Mavericks</a>
+        <a href="finals-trivia.html">Finals Trivia</a>
+      </nav>
+      <p>Tanner Ruddell · Basketball trivia</p>
+    </div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

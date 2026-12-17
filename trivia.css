@@ -1,0 +1,289 @@
+.trivia-page {
+  --court: #102b46;
+  --court-light: #1d5b82;
+  --orange: #d97732;
+  --orange-dark: #a64e1a;
+}
+
+.trivia-hero {
+  padding: 3.75rem 0 3rem;
+  color: #fff;
+  background:
+    radial-gradient(circle at 85% 20%, rgba(217, 119, 50, 0.38), transparent 18rem),
+    linear-gradient(120deg, #102b46, #164765);
+}
+
+.trivia-hero .eyebrow {
+  color: #ffd39e;
+}
+
+.trivia-hero h1 {
+  margin: 0 0 0.75rem;
+  font-size: clamp(2.8rem, 7vw, 5rem);
+  color: #fff;
+}
+
+.trivia-hero p:last-child {
+  max-width: 42rem;
+  margin-bottom: 0;
+  color: #e4edf3;
+  font-size: 1.1rem;
+}
+
+.trivia-container {
+  max-width: 880px;
+  padding-top: 2rem;
+  padding-bottom: 3.5rem;
+}
+
+.scoreboard {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.8rem;
+  margin-bottom: 1.5rem;
+}
+
+.score-item {
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: 0.65rem;
+  background: #fff;
+  text-align: center;
+}
+
+.score-label {
+  display: block;
+  margin-bottom: 0.15rem;
+  color: var(--muted);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.score-item strong {
+  color: var(--court);
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 1.4rem;
+}
+
+.progress-wrap {
+  margin-bottom: 1rem;
+}
+
+.progress-label {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.4rem;
+  color: var(--muted);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.progress-track {
+  height: 0.65rem;
+  overflow: hidden;
+  border-radius: 999px;
+  background: #e5e0d8;
+}
+
+.progress-track span {
+  display: block;
+  width: 0;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, var(--orange), #f2ad54);
+  transition: width 180ms ease;
+}
+
+.quiz-card,
+.results-card {
+  padding: clamp(1.25rem, 4vw, 2.5rem);
+  border: 1px solid var(--line);
+  border-radius: 0.9rem;
+  background: #fff;
+  box-shadow: 0 1rem 2.5rem rgba(28, 25, 23, 0.08);
+}
+
+.question-category {
+  margin: 0 0 0.6rem;
+  color: var(--orange-dark);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.quiz-card h2,
+.results-card h2 {
+  margin: 0 0 1.5rem;
+  color: var(--court);
+  font-size: clamp(1.5rem, 4vw, 2.2rem);
+  line-height: 1.2;
+}
+
+.answer-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+}
+
+.answer-option {
+  min-height: 3.5rem;
+  padding: 0.8rem 1rem;
+  border: 1px solid #d6d2cb;
+  border-radius: 0.55rem;
+  background: #fff;
+  color: var(--ink);
+  font: inherit;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 140ms ease, background 140ms ease, transform 140ms ease;
+}
+
+.answer-option:hover:not(:disabled),
+.answer-option:focus-visible {
+  border-color: var(--court-light);
+  background: #f0f6f9;
+  transform: translateY(-1px);
+}
+
+.answer-option:focus-visible,
+.next-button:focus-visible,
+.results-card button:focus-visible {
+  outline: 3px solid rgba(217, 119, 50, 0.45);
+  outline-offset: 2px;
+}
+
+.answer-option:disabled {
+  cursor: default;
+}
+
+.answer-option.is-correct {
+  border-color: #3a8057;
+  background: #eaf5ee;
+  color: #205b37;
+}
+
+.answer-option.is-incorrect {
+  border-color: #b94a48;
+  background: #fff0ef;
+  color: #8c2523;
+}
+
+.answer-feedback {
+  margin: 1.2rem 0 0;
+  padding: 0.9rem 1rem;
+  border-radius: 0.55rem;
+  background: #f2f4f5;
+  color: var(--ink);
+}
+
+.answer-feedback.is-correct {
+  background: #eaf5ee;
+  color: #205b37;
+}
+
+.answer-feedback.is-incorrect {
+  background: #fff0ef;
+  color: #8c2523;
+}
+
+.next-button {
+  margin-top: 1rem;
+}
+
+.results-card {
+  text-align: center;
+}
+
+.results-card h2 {
+  margin-bottom: 0.5rem;
+}
+
+.results-card > p:not(.question-category) {
+  color: var(--muted);
+}
+
+.results-score {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: baseline;
+  gap: 0.5rem;
+  margin: 1.25rem 0;
+}
+
+.results-score strong {
+  color: var(--court);
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 1.5rem;
+}
+
+.results-score span {
+  margin-right: 1rem;
+  color: var(--muted);
+}
+
+.fact-notes {
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.fact-notes h2 {
+  color: var(--ink);
+  font-family: "Figtree", system-ui, sans-serif;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.fact-notes ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1.2rem;
+  margin: 0;
+  padding-left: 1.2rem;
+}
+
+.fact-notes a {
+  color: var(--court-light);
+}
+
+[hidden] {
+  display: none !important;
+}
+
+@media (max-width: 600px) {
+  .trivia-hero {
+    padding: 2.75rem 0 2.25rem;
+  }
+
+  .scoreboard {
+    gap: 0.45rem;
+  }
+
+  .score-item {
+    padding: 0.75rem 0.4rem;
+  }
+
+  .score-item strong {
+    font-size: 1.2rem;
+  }
+
+  .answer-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}

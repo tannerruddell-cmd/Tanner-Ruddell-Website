@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dirk and the 2011 Mavericks</title>
+  <meta name="description" content="A playful trip through the Dallas Mavericks' 2011 championship run.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="scratch.css">
+  <script type="module" src="https://public.tableau.com/javascripts/api/tableau.embedding.3.latest.min.js"></script>
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <strong>2011 · Dallas Mavericks</strong>
+      <nav aria-label="Run navigation">
+        <a href="index.html">Home</a>
+        <a href="resume.html">Résumé</a>
+        <a href="scratch.html" aria-current="page">Dirk &amp; the 2011 Mavericks</a>
+        <a href="finals-trivia.html">Finals Trivia</a>
+        <a href="#run">The run</a>
+        <a href="#rivals">Four rounds</a>
+        <a href="#dirk">Dirk</a>
+        <a href="#video">Watch</a>
+        <a href="#tableau">Stats</a>
+      </nav>
+    </header>
+
+    <div id="banner">
+      <div class="court-lines" aria-hidden="true"></div>
+      <div class="kicker-box">
+        <p class="eyebrow">One team · 16 wins · zero doubts left</p>
+        <h1>DIRK'S<br>Bloody<br>Playoffs</h1>
+        <p class="deck">The 2011 Dallas Mavericks turned a postseason of impossible matchups into the greatest surprise championship of the modern NBA era.</p>
+      </div>
+    </div>
+
+    <article id="story">
+      <div id="story-body">
+        <div class="prose">
+          <section id="run" class="opening">
+            <p class="big-drop">THE MISSION</p>
+            <h2>Four stars. Four rounds. One ring.</h2>
+            <p>Dallas entered the playoffs carrying years of postseason frustration. Led by Dirk Nowitzki, the Mavericks outworked, outshot, and outlasted a gauntlet of All-Stars.</p>
+          </section>
+
+          <section id="rivals" class="rounds">
+            <h2>THE ROAD TO RING <span>11</span></h2>
+            <div class="round-grid">
+              <article class="round-card">
+                <p class="round-number">ROUND 1</p>
+                <h3>Blazers</h3>
+                <p class="series">Mavericks win 4–2</p>
+                <p>Dallas survived Brandon Roy's 18-point fourth quarter in Portland, then stole Game 2 and closed with poise in Dallas.</p>
+              </article>
+              <article class="round-card blue">
+                <p class="round-number">ROUND 2</p>
+                <h3>Lakers</h3>
+                <p class="series">Mavericks sweep 4–0</p>
+                <p>Jason Terry, J.J. Barea, and Dirk dismantled the reigning champion Lakers of Kobe Bryant and Pau Gasol.</p>
+              </article>
+              <article class="round-card green">
+                <p class="round-number">CONFERENCE</p>
+                <h3>Thunder</h3>
+                <p class="series">Mavericks win 4–1</p>
+                <p>Dallas quieted Oklahoma City's young trio of Kevin Durant, Russell Westbrook, and James Harden to reach the Finals.</p>
+              </article>
+              <article class="round-card gold">
+                <p class="round-number">FINALS</p>
+                <h3>Heat</h3>
+                <p class="series">Mavericks win 4–2</p>
+                <p>The Mavericks erased Miami's 2–1 lead and beat LeBron James, Dwyane Wade, and Chris Bosh for the franchise's first title.</p>
+              </article>
+            </div>
+          </section>
+
+          <section id="dirk" class="dirk-section">
+            <div class="dirk-badge">
+              <span>2011</span>
+              <small>NBA<br>CHAMPIONS</small>
+            </div>
+            <div>
+              <p class="eyebrow">THE BIG GERMAN</p>
+              <h2>Dirk Nowitzki</h2>
+              <p>Dirk averaged <strong>27.7 points</strong> in the playoffs and won Finals MVP. His one-legged fadeaway became nearly impossible to stop, especially in the biggest fourth quarters.</p>
+              <ul class="stat-list">
+                <li><strong>26.0</strong><span>regular season PPG</span></li>
+                <li><strong>27.7</strong><span>postseason PPG</span></li>
+                <li><strong>4</strong><span>Finals wins</span></li>
+              </ul>
+            </div>
+          </section>
+
+          <section class="video-block" id="video" aria-labelledby="video-title">
+            <p class="eyebrow">WATCH THE STORY</p>
+            <h2 id="video-title">How Dirk and the Mavericks did the impossible</h2>
+            <p>Watch the video about Dallas's 2011 championship run.</p>
+            <div class="video-frame">
+              <iframe
+                src="https://www.youtube-nocookie.com/embed/Lm-p-Wjj1BE"
+                title="How Dirk And The Mavericks Did The Impossible"
+                loading="lazy"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen>
+              </iframe>
+            </div>
+            <p class="video-fallback"><a href="https://www.youtube.com/watch?v=Lm-p-Wjj1BE" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>
+          </section>
+
+          <section class="quote-block">
+            <blockquote>“It's a big one for the organization. It's a big one for the city.”</blockquote>
+            <cite>— Dirk Nowitzki</cite>
+          </section>
+
+          <div class="media-block" id="tableau">
+            <p class="eyebrow">POSTSEASON PULSE</p>
+            <h2>NBA Finals performance across eras</h2>
+            <p>Compare player productivity and usage across NBA Finals series since 1984–85. Use the player selectors to explore championship performances, then see how Dallas's 2011 run fits into the bracket above.</p>
+            <p><a href="https://public.tableau.com/views/NBAFinalsUsageVs_GameScore/ComparePlayersbyFinals?:showVizHome=no" target="_blank" rel="noopener noreferrer">Open the dashboard on Tableau Public</a></p>
+            <div class="bracket" aria-label="2011 playoff bracket">
+              <div><span>R1</span><strong>POR</strong><em>4–2</em></div>
+              <div><span>R2</span><strong>LAL</strong><em>4–0</em></div>
+              <div><span>WCF</span><strong>OKC</strong><em>4–1</em></div>
+              <div><span>NBA Finals</span><strong>MIA</strong><em>4–2</em></div>
+            </div>
+            <div class="tableau-shell">
+              <tableau-viz
+                id="finals-viz"
+                src="https://public.tableau.com/views/NBAFinalsUsageVs_GameScore/ComparePlayersbyFinals?:showVizHome=no"
+                toolbar="bottom"
+                hide-tabs>
+              </tableau-viz>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <footer class="foot">
+      <nav aria-label="Footer">
+        <a href="index.html">Home</a>
+        <a href="resume.html">Résumé</a>
+        <a href="scratch.html">Dirk &amp; the 2011 Mavericks</a>
+        <a href="finals-trivia.html">Finals Trivia</a>
+        <a href="#run">The run</a>
+        <a href="#rivals">Four rounds</a>
+        <a href="#dirk">Dirk</a>
+        <a href="#video">Watch</a>
+        <a href="#banner">Back to top</a>
+      </nav>
+      <p>Built for 2011 championship nostalgia · Dallas, Texas</p>
+    </footer>
+  </div>
+</body>
+</html>
